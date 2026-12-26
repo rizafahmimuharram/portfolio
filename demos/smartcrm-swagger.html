@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartCRM API v1 — Interactive OpenAPI 3.0 Docs | Riza Fahmi Muharram</title>
+  <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5.17.14/swagger-ui.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #FAF9F6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .top-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 24px;
+      background: #14171A;
+      color: #FAF9F6;
+      border-bottom: 1px solid #2A2F36;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      flex-wrap: wrap;
+    }
+    .top-banner a {
+      color: #FDE68A;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .top-banner a:hover { text-decoration: underline; }
+    .top-banner .meta {
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.2);
+      color: #6EE7B7;
+      font-size: 12px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    #swagger-ui {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 16px 20px 64px;
+    }
+  </style>
+</head>
+<body>
+  <header class="top-banner">
+    <div>
+      <a href="../index.html">← Kembali ke Portofolio Riza Fahmi</a>
+      <span class="badge">Live OpenAPI 3.0 Spec</span>
+    </div>
+    <div class="meta">
+      SmartCRM — Tim BR-006 (System Integration &amp; API) · PT Padepokan × Telkom University · Laravel 13 + Sanctum + L5-Swagger
+    </div>
+  </header>
+  <div id="swagger-ui"></div>
+  <script src="https://unpkg.com/swagger-ui-dist@5.17.14/swagger-ui-bundle.js"></script>
+  <script>
+    window.onload = function () {
+      window.ui = SwaggerUIBundle({
+        url: "../assets/smartcrm-openapi.json",
+        dom_id: "#swagger-ui",
+        deepLinking: true,
+        docExpansion: "list",
+        defaultModelsExpandDepth: 1,
+        filter: true,
+        presets: [SwaggerUIBundle.presets.apis]
+      });
+    };
+  </script>
+</body>
+</html>
